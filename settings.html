@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - PokeTrade</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="pokedex-wrapper">
+
+        <!-- LEFT PANEL (Main Screen) -->
+        <div class="left-panel">
+            <div class="left-top-curve">
+                <div class="camera-lens-big">
+                    <div class="reflection"></div>
+                </div>
+                <div class="status-lights">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                </div>
+            </div>
+
+            <div class="screen-container">
+                <div class="screen-border">
+                    <div class="screen-inner">
+                        <div class="screen-content">
+                            <nav class="modern-nav">
+                                <a href="dashboard.html"
+                                    style="font-size: 12px; color: var(--ui-yellow); font-weight: bold;">
+                                    <i class="fas fa-chevron-left"></i> DASH
+                                </a>
+                                <div class="nav-brand">SYSTEM CONFIG</div>
+                            </nav>
+
+                            <div style="overflow-y: auto; height: 90%; padding-right: 5px;">
+
+                                <!-- Notifications -->
+                                <div class="glass-card" style="margin-bottom: 15px; padding: 15px;">
+                                    <div
+                                        style="font-size: 10px; color: var(--ui-blue); font-weight: bold; margin-bottom: 10px;">
+                                        NOTIFICATIONS</div>
+
+                                    <div
+                                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                                        <div style="font-size: 10px; color: #FFF;">Trade Alerts</div>
+                                        <div
+                                            style="width: 30px; height: 16px; background: var(--ui-green); border-radius: 10px; position: relative;">
+                                            <div
+                                                style="width: 12px; height: 12px; background: #FFF; border-radius: 50%; position: absolute; right: 2px; top: 2px;">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                                        <div style="font-size: 10px; color: #FFF;">Price Drops</div>
+                                        <div
+                                            style="width: 30px; height: 16px; background: var(--ui-green); border-radius: 10px; position: relative;">
+                                            <div
+                                                style="width: 12px; height: 12px; background: #FFF; border-radius: 50%; position: absolute; right: 2px; top: 2px;">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Privacy -->
+                                <div class="glass-card" style="margin-bottom: 15px; padding: 15px;">
+                                    <div
+                                        style="font-size: 10px; color: var(--ui-blue); font-weight: bold; margin-bottom: 10px;">
+                                        PRIVACY</div>
+
+                                    <div
+                                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                                        <div style="font-size: 10px; color: #FFF;">Public Profile</div>
+                                        <div
+                                            style="width: 30px; height: 16px; background: var(--ui-green); border-radius: 10px; position: relative;">
+                                            <div
+                                                style="width: 12px; height: 12px; background: #FFF; border-radius: 50%; position: absolute; right: 2px; top: 2px;">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                                        <div style="font-size: 10px; color: #FFF;">Show Inventory</div>
+                                        <div
+                                            style="width: 30px; height: 16px; background: #555; border-radius: 10px; position: relative;">
+                                            <div
+                                                style="width: 12px; height: 12px; background: #AAA; border-radius: 50%; position: absolute; left: 2px; top: 2px;">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Account -->
+                                <div class="glass-card" style="padding: 15px;">
+                                    <div
+                                        style="font-size: 10px; color: var(--ui-blue); font-weight: bold; margin-bottom: 10px;">
+                                        ACCOUNT</div>
+                                    <div style="font-size: 10px; color: #ef4444; cursor: pointer;">Delete Account</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="controls-left">
+                    <div class="black-button-round" onclick="window.location.href='index.html'"></div>
+                    <div class="system-buttons">
+                        <div class="pill-btn" style="background: #900;"></div>
+                        <div class="pill-btn" style="background: #009;"></div>
+                    </div>
+                    <div class="d-pad">
+                        <div class="up"></div>
+                        <div class="right"></div>
+                        <div class="down"></div>
+                        <div class="left"></div>
+                        <div class="center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HINGE -->
+        <div class="hinge">
+            <div class="hinge-joint"></div>
+            <div class="hinge-joint"></div>
+        </div>
+
+        <!-- RIGHT PANEL (Controls) -->
+        <div class="right-panel">
+            <div class="right-content">
+
+                <div class="info-screen">
+                    <div style="margin-bottom: 5px;">CONFIG</div>
+                    <div style="font-size: 10px; color: #AAA;">v1.0.2</div>
+                </div>
+
+                <div class="keypad-grid">
+                    <a href="index.html" class="key-btn">HOME</a>
+                    <a href="browse.html" class="key-btn">CARDS</a>
+                    <a href="dashboard.html" class="key-btn">DASH</a>
+                    <a href="login.html" class="key-btn">LOGIN</a>
+                    <a href="scan.html" class="key-btn">SCAN</a>
+                    <a href="trade-list.html" class="key-btn">TRADE</a>
+                    <a href="cart.html" class="key-btn">CART</a>
+                    <a href="wishlist.html" class="key-btn">WISH</a>
+                    <a href="notifications.html" class="key-btn">ALERT</a>
+                    <a href="settings.html" class="key-btn">CONFIG</a>
+                </div>
+
+                <div class="action-row">
+                    <a href="dashboard.html" class="white-btn"
+                        style="display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: #333;">SAVE</a>
+                </div>
+
+                <div style="display: flex; align-items: center; margin-top: 10px;">
+                    <div style="font-size: 10px; color: #440000; font-weight: bold;">POKETRADE</div>
+                    <div class="yellow-circle" onclick="location.reload()"></div>
+                </div>
+
+                <div class="black-screens">
+                    <a href="dashboard.html" class="mini-screen">BACK</a>
+                    <a href="index.html" class="mini-screen">HOME</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="pokedex-controls.js"></script>
+</body>
+
+</html>

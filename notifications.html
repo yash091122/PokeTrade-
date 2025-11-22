@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications - PokeTrade</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="pokedex-wrapper">
+
+        <!-- LEFT PANEL (Main Screen) -->
+        <div class="left-panel">
+            <div class="left-top-curve">
+                <div class="camera-lens-big">
+                    <div class="reflection"></div>
+                </div>
+                <div class="status-lights">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                </div>
+            </div>
+
+            <div class="screen-container">
+                <div class="screen-border">
+                    <div class="screen-inner">
+                        <div class="screen-content">
+                            <nav class="modern-nav">
+                                <a href="dashboard.html"
+                                    style="font-size: 12px; color: var(--ui-yellow); font-weight: bold;">
+                                    <i class="fas fa-chevron-left"></i> DASH
+                                </a>
+                                <div class="nav-brand">ALERTS</div>
+                            </nav>
+
+                            <div style="overflow-y: auto; height: 90%; padding-right: 5px;">
+
+                                <!-- Notification 1 (Unread) -->
+                                <div class="glass-card"
+                                    style="margin-bottom: 10px; padding: 10px; border-left: 3px solid var(--ui-yellow); background: rgba(250, 204, 21, 0.1);">
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                        <div style="font-size: 10px; font-weight: bold; color: #FFF;">Trade Offer
+                                            Received</div>
+                                        <div style="font-size: 8px; color: #AAA;">2m ago</div>
+                                    </div>
+                                    <div style="font-size: 9px; color: #DDD;">Gary Oak offered Lugia V for your
+                                        Charizard.</div>
+                                </div>
+
+                                <!-- Notification 2 -->
+                                <div class="glass-card"
+                                    style="margin-bottom: 10px; padding: 10px; border-left: 3px solid var(--ui-green);">
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                        <div style="font-size: 10px; font-weight: bold; color: #FFF;">Item Sold</div>
+                                        <div style="font-size: 8px; color: #AAA;">1h ago</div>
+                                    </div>
+                                    <div style="font-size: 9px; color: #DDD;">Your Pikachu (Promo) was sold for $120.00.
+                                    </div>
+                                </div>
+
+                                <!-- Notification 3 -->
+                                <div class="glass-card"
+                                    style="margin-bottom: 10px; padding: 10px; border-left: 3px solid var(--ui-blue);">
+                                    <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                        <div style="font-size: 10px; font-weight: bold; color: #FFF;">Price Drop Alert
+                                        </div>
+                                        <div style="font-size: 8px; color: #AAA;">5h ago</div>
+                                    </div>
+                                    <div style="font-size: 9px; color: #DDD;">Umbreon VMAX is now 5% cheaper.</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="controls-left">
+                    <div class="black-button-round" onclick="window.location.href='index.html'"></div>
+                    <div class="system-buttons">
+                        <div class="pill-btn" style="background: #900;"></div>
+                        <div class="pill-btn" style="background: #009;"></div>
+                    </div>
+                    <div class="d-pad">
+                        <div class="up"></div>
+                        <div class="right"></div>
+                        <div class="down"></div>
+                        <div class="left"></div>
+                        <div class="center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HINGE -->
+        <div class="hinge">
+            <div class="hinge-joint"></div>
+            <div class="hinge-joint"></div>
+        </div>
+
+        <!-- RIGHT PANEL (Controls) -->
+        <div class="right-panel">
+            <div class="right-content">
+
+                <div class="info-screen">
+                    <div style="margin-bottom: 5px;">INBOX</div>
+                    <div style="font-size: 10px; color: #AAA;">3 New</div>
+                </div>
+
+                <div class="keypad-grid">
+                    <a href="index.html" class="key-btn">HOME</a>
+                    <a href="browse.html" class="key-btn">CARDS</a>
+                    <a href="dashboard.html" class="key-btn">DASH</a>
+                    <a href="login.html" class="key-btn">LOGIN</a>
+                    <a href="scan.html" class="key-btn">SCAN</a>
+                    <a href="trade-list.html" class="key-btn">TRADE</a>
+                    <a href="cart.html" class="key-btn">CART</a>
+                    <a href="wishlist.html" class="key-btn">WISH</a>
+                    <a href="notifications.html" class="key-btn">ALERT</a>
+                    <a href="settings.html" class="key-btn">CONFIG</a>
+                </div>
+
+                <div class="action-row">
+                    <a href="#" class="white-btn"
+                        style="display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: #333;">CLEAR
+                        ALL</a>
+                </div>
+
+                <div style="display: flex; align-items: center; margin-top: 10px;">
+                    <div style="font-size: 10px; color: #440000; font-weight: bold;">POKETRADE</div>
+                    <div class="yellow-circle" onclick="location.reload()"></div>
+                </div>
+
+                <div class="black-screens">
+                    <a href="dashboard.html" class="mini-screen">BACK</a>
+                    <a href="index.html" class="mini-screen">HOME</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="pokedex-controls.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Detail - PokeTrade</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="pokedex-wrapper">
+
+        <!-- LEFT PANEL (Main Screen) -->
+        <div class="left-panel">
+            <div class="left-top-curve">
+                <div class="camera-lens-big">
+                    <div class="reflection"></div>
+                </div>
+                <div class="status-lights">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                </div>
+            </div>
+
+            <div class="screen-container">
+                <div class="screen-border">
+                    <div class="screen-inner">
+                        <div class="screen-content">
+                            <nav class="modern-nav">
+                                <a href="browse.html"
+                                    style="font-size: 12px; color: var(--ui-yellow); font-weight: bold;">
+                                    <i class="fas fa-chevron-left"></i> BACK
+                                </a>
+                                <div class="nav-brand">ANALYSIS MODE</div>
+                            </nav>
+
+                            <div class="card-detail-container">
+                                <div class="card-hero-display">
+                                    <div class="glass-card card-frame">
+                                        <img src="https://images.pokemontcg.io/swsh7/215_hires.png"
+                                            class="card-detail-img">
+                                    </div>
+
+                                    <h1 class="modern-title card-name">Umbreon VMAX</h1>
+                                    <div class="card-set-info">Evolving Skies • Secret Rare</div>
+
+                                    <div class="glass-card price-row">
+                                        <div class="price-label">MARKET VALUE</div>
+                                        <div class="price-value">$680.00</div>
+                                    </div>
+
+                                    <!-- Market Graph -->
+                                    <div class="glass-card market-graph-box">
+                                        <div class="graph-label">PRICE HISTORY (7 DAYS)</div>
+                                        <div class="graph-bars">
+                                            <div class="bar" style="height: 40%;"></div>
+                                            <div class="bar" style="height: 50%;"></div>
+                                            <div class="bar" style="height: 45%;"></div>
+                                            <div class="bar" style="height: 70%;"></div>
+                                            <div class="bar" style="height: 60%;"></div>
+                                            <div class="bar" style="height: 85%;"></div>
+                                            <div class="bar active" style="height: 100%;"></div>
+                                        </div>
+                                    </div>
+
+                                    <div class="stats-grid">
+                                        <div class="stat-item">
+                                            <div class="stat-icon red"><i class="fas fa-heart"></i></div>
+                                            <div class="stat-info">
+                                                <div>HP</div>
+                                                <div>310</div>
+                                            </div>
+                                        </div>
+                                        <div class="stat-item">
+                                            <div class="stat-icon purple"><i class="fas fa-bolt"></i></div>
+                                            <div class="stat-info">
+                                                <div>TYPE</div>
+                                                <div>Dark</div>
+                                            </div>
+                                        </div>
+                                        <div class="stat-item">
+                                            <div class="stat-icon green"><i class="fas fa-leaf"></i></div>
+                                            <div class="stat-info">
+                                                <div>WEAK</div>
+                                                <div>Grass</div>
+                                            </div>
+                                        </div>
+                                        <div class="stat-item">
+                                            <div class="stat-icon yellow"><i class="fas fa-forward"></i></div>
+                                            <div class="stat-info">
+                                                <div>RETREAT</div>
+                                                <div>2</div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Seller Info -->
+                                    <div class="glass-card seller-card">
+                                        <div class="seller-label">SELLER INFORMATION</div>
+                                        <div class="seller-row">
+                                            <div class="seller-avatar">GO</div>
+                                            <div class="seller-details">
+                                                <div class="seller-name">Gary Oak</div>
+                                                <div class="seller-rating">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star-half-alt"></i>
+                                                    (4.8)
+                                                </div>
+                                            </div>
+                                            <div class="seller-chat"><i class="fas fa-comment-dots"></i></div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Action Buttons -->
+                                    <div class="card-actions">
+                                        <button onclick="window.location.href='cart.html'" class="action-btn green">
+                                            <i class="fas fa-shopping-cart"></i> ADD TO CART
+                                        </button>
+                                        <button onclick="window.location.href='trade.html'" class="action-btn blue">
+                                            <i class="fas fa-exchange-alt"></i> REQUEST TRADE
+                                        </button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="controls-left">
+                    <div class="black-button-round" onclick="window.location.href='index.html'"></div>
+                    <div class="system-buttons">
+                        <div class="pill-btn" style="background: #900;"></div>
+                        <div class="pill-btn" style="background: #009;"></div>
+                    </div>
+                    <div class="d-pad">
+                        <div class="up"></div>
+                        <div class="right"></div>
+                        <div class="down"></div>
+                        <div class="left"></div>
+                        <div class="center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HINGE -->
+        <div class="hinge">
+            <div class="hinge-joint"></div>
+            <div class="hinge-joint"></div>
+        </div>
+
+        <!-- RIGHT PANEL (Controls) -->
+        <div class="right-panel">
+            <div class="right-content">
+
+                <div class="info-screen">
+                    <div style="margin-bottom: 5px;">ACTIONS</div>
+                    <div style="font-size: 10px; color: #AAA;">Select Option</div>
+                </div>
+
+                <div class="keypad-grid">
+                    <a href="index.html" class="key-btn">HOME</a>
+                    <a href="browse.html" class="key-btn">CARDS</a>
+                    <a href="dashboard.html" class="key-btn">DASH</a>
+                    <a href="login.html" class="key-btn">LOGIN</a>
+                    <a href="scan.html" class="key-btn">SCAN</a>
+                    <a href="trade-list.html" class="key-btn">TRADE</a>
+                    <a href="cart.html" class="key-btn">CART</a>
+                    <a href="wishlist.html" class="key-btn">WISH</a>
+                    <a href="notifications.html" class="key-btn">ALERT</a>
+                    <a href="settings.html" class="key-btn">CONFIG</a>
+                </div>
+
+                <div class="action-row">
+                    <a href="#" class="white-btn"
+                        style="display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: #333;">BUY</a>
+                    <a href="trade.html" class="white-btn"
+                        style="display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: #333;">OFFER</a>
+                </div>
+
+                <div style="display: flex; align-items: center; margin-top: 10px;">
+                    <div style="font-size: 10px; color: #440000; font-weight: bold;">POKETRADE</div>
+                    <div class="yellow-circle" onclick="location.reload()"></div>
+                </div>
+
+                <div class="black-screens">
+                    <a href="browse.html" class="mini-screen">BACK</a>
+                    <a href="index.html" class="mini-screen">HOME</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="pokedex-controls.js"></script>
+</body>
+
+</html>

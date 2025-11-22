@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Listing - PokeTrade</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="pokedex-wrapper">
+
+        <!-- LEFT PANEL (Main Screen) -->
+        <div class="left-panel">
+            <div class="left-top-curve">
+                <div class="camera-lens-big">
+                    <div class="reflection"></div>
+                </div>
+                <div class="status-lights">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                </div>
+            </div>
+
+            <div class="screen-container">
+                <div class="screen-border">
+                    <div class="screen-inner">
+                        <div class="screen-content">
+                            <nav class="modern-nav">
+                                <a href="dashboard.html"
+                                    style="font-size: 12px; color: var(--ui-yellow); font-weight: bold;">
+                                    <i class="fas fa-chevron-left"></i> DASH
+                                </a>
+                                <div class="nav-brand">NEW LISTING</div>
+                            </nav>
+
+                            <div style="overflow-y: auto; height: 90%; padding-right: 5px;">
+
+                                <!-- Image Upload -->
+                                <div class="glass-card"
+                                    style="margin-bottom: 15px; padding: 20px; text-align: center; border: 2px dashed #555; cursor: pointer;">
+                                    <i class="fas fa-camera"
+                                        style="font-size: 24px; color: #777; margin-bottom: 10px;"></i>
+                                    <div style="font-size: 10px; color: #AAA;">TAP TO SCAN CARD</div>
+                                </div>
+
+                                <!-- Form Fields -->
+                                <div class="glass-card" style="padding: 15px;">
+                                    <div style="margin-bottom: 10px;">
+                                        <label
+                                            style="font-size: 9px; color: var(--text-muted); display: block; margin-bottom: 4px;">CARD
+                                            NAME</label>
+                                        <input type="text" placeholder="e.g. Charizard"
+                                            style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); padding: 8px; border-radius: 4px; color: white; font-family: 'Rubik'; font-size: 11px; outline: none;">
+                                    </div>
+
+                                    <div style="display: flex; gap: 10px; margin-bottom: 10px;">
+                                        <div style="flex: 1;">
+                                            <label
+                                                style="font-size: 9px; color: var(--text-muted); display: block; margin-bottom: 4px;">SET</label>
+                                            <select
+                                                style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); padding: 8px; border-radius: 4px; color: white; font-family: 'Rubik'; font-size: 11px; outline: none;">
+                                                <option>Base Set</option>
+                                                <option>Evolving Skies</option>
+                                                <option>151</option>
+                                            </select>
+                                        </div>
+                                        <div style="flex: 1;">
+                                            <label
+                                                style="font-size: 9px; color: var(--text-muted); display: block; margin-bottom: 4px;">CONDITION</label>
+                                            <select
+                                                style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); padding: 8px; border-radius: 4px; color: white; font-family: 'Rubik'; font-size: 11px; outline: none;">
+                                                <option>Near Mint (NM)</option>
+                                                <option>Lightly Played (LP)</option>
+                                                <option>Damaged (DMG)</option>
+                                            </select>
+                                        </div>
+                                    </div>
+
+                                    <div style="margin-bottom: 10px;">
+                                        <label
+                                            style="font-size: 9px; color: var(--text-muted); display: block; margin-bottom: 4px;">PRICE
+                                            ($)</label>
+                                        <input type="number" placeholder="0.00"
+                                            style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid var(--ui-green); padding: 8px; border-radius: 4px; color: var(--ui-green); font-family: 'Rubik'; font-size: 14px; font-weight: bold; outline: none;">
+                                    </div>
+
+                                    <div style="margin-bottom: 5px;">
+                                        <label
+                                            style="font-size: 9px; color: var(--text-muted); display: block; margin-bottom: 4px;">DESCRIPTION</label>
+                                        <textarea rows="3" placeholder="Any defects or details..."
+                                            style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); padding: 8px; border-radius: 4px; color: white; font-family: 'Rubik'; font-size: 11px; outline: none; resize: none;"></textarea>
+                                    </div>
+                                </div>
+
+                                <!-- Preview -->
+                                <div style="margin-top: 15px; font-size: 9px; color: #AAA; text-align: center;">
+                                    Listing Fee: <span style="color: #FFF;">$0.50</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="controls-left">
+                    <div class="black-button-round" onclick="window.location.href='index.html'"></div>
+                    <div class="system-buttons">
+                        <div class="pill-btn" style="background: #900;"></div>
+                        <div class="pill-btn" style="background: #009;"></div>
+                    </div>
+                    <div class="d-pad">
+                        <div class="up"></div>
+                        <div class="right"></div>
+                        <div class="down"></div>
+                        <div class="left"></div>
+                        <div class="center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HINGE -->
+        <div class="hinge">
+            <div class="hinge-joint"></div>
+            <div class="hinge-joint"></div>
+        </div>
+
+        <!-- RIGHT PANEL (Controls) -->
+        <div class="right-panel">
+            <div class="right-content">
+
+                <div class="info-screen">
+                    <div style="margin-bottom: 5px;">MARKET</div>
+                    <div style="font-size: 10px; color: #AAA;">Create Listing</div>
+                </div>
+
+                <div class="keypad-grid">
+                    <a href="index.html" class="key-btn">HOME</a>
+                    <a href="browse.html" class="key-btn">CARDS</a>
+                    <a href="dashboard.html" class="key-btn">DASH</a>
+                    <a href="login.html" class="key-btn">LOGIN</a>
+                    <a href="scan.html" class="key-btn">SCAN</a>
+                    <a href="trade-list.html" class="key-btn">TRADE</a>
+                    <a href="cart.html" class="key-btn">CART</a>
+                    <a href="wishlist.html" class="key-btn">WISH</a>
+                    <a href="notifications.html" class="key-btn">ALERT</a>
+                    <a href="settings.html" class="key-btn">CONFIG</a>
+                </div>
+
+                <div class="action-row">
+                    <a href="dashboard.html" class="white-btn"
+                        style="display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: #333; background: linear-gradient(180deg, #4ade80 0%, #22c55e 100%); border-color: #16a34a;">PUBLISH</a>
+                    <a href="dashboard.html" class="white-btn"
+                        style="display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: #333;">CANCEL</a>
+                </div>
+
+                <div style="display: flex; align-items: center; margin-top: 10px;">
+                    <div style="font-size: 10px; color: #440000; font-weight: bold;">POKETRADE</div>
+                    <div class="yellow-circle" onclick="location.reload()"></div>
+                </div>
+
+                <div class="black-screens">
+                    <a href="dashboard.html" class="mini-screen">BACK</a>
+                    <a href="index.html" class="mini-screen">HOME</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="pokedex-controls.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Scanner - PokeTrade</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="pokedex-wrapper">
+
+        <!-- LEFT PANEL (Main Screen) -->
+        <div class="left-panel">
+            <div class="left-top-curve">
+                <div class="camera-lens-big">
+                    <div class="reflection"></div>
+                </div>
+                <div class="status-lights">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                </div>
+            </div>
+
+            <div class="screen-container">
+                <div class="screen-border">
+                    <div class="screen-inner">
+                        <div class="screen-content">
+                            <nav class="modern-nav">
+                                <a href="index.html"
+                                    style="font-size: 12px; color: var(--ui-yellow); font-weight: bold;">
+                                    <i class="fas fa-chevron-left"></i> HOME
+                                </a>
+                                <div class="nav-brand">CARD SCANNER</div>
+                            </nav>
+
+                            <!-- Scanner Interface -->
+                            <div class="scanner-container">
+                                <div class="scanner-viewfinder">
+                                    <div class="scan-overlay">
+                                        <div class="scan-corner tl"></div>
+                                        <div class="scan-corner tr"></div>
+                                        <div class="scan-corner bl"></div>
+                                        <div class="scan-corner br"></div>
+                                        <div class="scan-line"></div>
+                                    </div>
+                                    <div class="scanner-placeholder">
+                                        <i class="fas fa-camera"
+                                            style="font-size: 40px; color: var(--ui-blue); margin-bottom: 10px;"></i>
+                                        <div style="font-size: 11px; color: #FFF; margin-bottom: 5px;">POSITION CARD IN
+                                            FRAME</div>
+                                        <div style="font-size: 9px; color: var(--text-muted);">Scanning active...</div>
+                                    </div>
+                                </div>
+
+                                <!-- Upload Alternative -->
+                                <div class="upload-section">
+                                    <label for="cardUpload" class="upload-btn">
+                                        <i class="fas fa-upload"></i>
+                                        <span>UPLOAD IMAGE</span>
+                                    </label>
+                                    <input type="file" id="cardUpload" accept="image/*" style="display: none;">
+                                </div>
+
+                                <!-- Scan Results (Initially Hidden) -->
+                                <div class="scan-results" id="scanResults" style="display: none;">
+                                    <div class="section-title">SCAN RESULTS</div>
+                                    <div class="glass-card" style="padding: 15px;">
+                                        <div
+                                            style="display: flex; gap: 15px; align-items: center; margin-bottom: 15px;">
+                                            <img src="https://images.pokemontcg.io/base1/4_hires.png"
+                                                style="width: 60px; height: 84px; border-radius: 4px;">
+                                            <div style="flex: 1;">
+                                                <div
+                                                    style="font-size: 14px; font-weight: bold; color: #FFF; margin-bottom: 4px;">
+                                                    Charizard</div>
+                                                <div
+                                                    style="font-size: 10px; color: var(--text-muted); margin-bottom: 8px;">
+                                                    Base Set • #4/102</div>
+                                                <div
+                                                    style="font-size: 12px; color: var(--ui-green); font-weight: bold;">
+                                                    $350.00</div>
+                                            </div>
+                                        </div>
+                                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+                                            <a href="card.html" class="glass-card"
+                                                style="padding: 10px; text-align: center; text-decoration: none; font-size: 10px; font-weight: bold; color: var(--ui-blue);">
+                                                <i class="fas fa-eye"></i> VIEW DETAILS
+                                            </a>
+                                            <a href="listing-add.html" class="glass-card"
+                                                style="padding: 10px; text-align: center; text-decoration: none; font-size: 10px; font-weight: bold; color: var(--ui-green);">
+                                                <i class="fas fa-plus"></i> ADD LISTING
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Quick Tips -->
+                                <div class="glass-card" style="padding: 12px; margin-top: 15px;">
+                                    <div
+                                        style="font-size: 10px; font-weight: bold; color: var(--ui-yellow); margin-bottom: 8px;">
+                                        <i class="fas fa-lightbulb"></i> SCANNING TIPS
+                                    </div>
+                                    <div style="font-size: 9px; color: var(--text-muted); line-height: 1.6;">
+                                        • Ensure good lighting<br>
+                                        • Keep card flat and centered<br>
+                                        • Avoid glare and shadows<br>
+                                        • Use high resolution images
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="controls-left">
+                    <div class="black-button-round" onclick="window.location.href='index.html'"></div>
+                    <div class="system-buttons">
+                        <div class="pill-btn" style="background: #900;"></div>
+                        <div class="pill-btn" style="background: #009;"></div>
+                    </div>
+                    <div class="d-pad">
+                        <div class="up"></div>
+                        <div class="right"></div>
+                        <div class="down"></div>
+                        <div class="left"></div>
+                        <div class="center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HINGE -->
+        <div class="hinge">
+            <div class="hinge-joint"></div>
+            <div class="hinge-joint"></div>
+        </div>
+
+        <!-- RIGHT PANEL (Controls) -->
+        <div class="right-panel">
+            <div class="right-content">
+
+                <div class="info-screen">
+                    <div style="margin-bottom: 5px;">SCANNER</div>
+                    <div style="font-size: 10px; color: #AAA;">Ready</div>
+                </div>
+
+                <div class="keypad-grid">
+                    <a href="index.html" class="key-btn">HOME</a>
+                    <a href="browse.html" class="key-btn">CARDS</a>
+                    <a href="dashboard.html" class="key-btn">DASH</a>
+                    <a href="login.html" class="key-btn">LOGIN</a>
+                    <a href="scan.html" class="key-btn">SCAN</a>
+                    <a href="trade-list.html" class="key-btn">TRADE</a>
+                    <a href="cart.html" class="key-btn">CART</a>
+                    <a href="wishlist.html" class="key-btn">WISH</a>
+                    <a href="notifications.html" class="key-btn">ALERT</a>
+                    <a href="settings.html" class="key-btn">CONFIG</a>
+                </div>
+
+                <div class="action-row">
+                    <div id="scanBtn" class="white-btn"
+                        style="cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: #333;">
+                        SCAN NOW</div>
+                    <div id="resetBtn" class="white-btn"
+                        style="cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: #333;">
+                        RESET</div>
+                </div>
+
+                <div style="display: flex; align-items: center; margin-top: 10px;">
+                    <div style="font-size: 10px; color: #440000; font-weight: bold;">POKETRADE</div>
+                    <div class="yellow-circle" onclick="location.reload()"></div>
+                </div>
+
+                <div class="black-screens">
+                    <a href="browse.html" class="mini-screen">MARKET</a>
+                    <a href="dashboard.html" class="mini-screen">PROFILE</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Simulate scan functionality
+        const scanBtn = document.getElementById('scanBtn');
+        const resetBtn = document.getElementById('resetBtn');
+        const scanResults = document.getElementById('scanResults');
+        const cardUpload = document.getElementById('cardUpload');
+
+        scanBtn.addEventListener('click', () => {
+            // Simulate scanning delay
+            setTimeout(() => {
+                scanResults.style.display = 'block';
+            }, 1500);
+        });
+
+        resetBtn.addEventListener('click', () => {
+            scanResults.style.display = 'none';
+        });
+
+        cardUpload.addEventListener('change', (e) => {
+            if (e.target.files.length > 0) {
+                // Simulate processing uploaded image
+                setTimeout(() => {
+                    scanResults.style.display = 'block';
+                }, 1000);
+            }
+        });
+    </script>
+
+    <script src="pokedex-controls.js"></script>
+</body>
+
+</html>

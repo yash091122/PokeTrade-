@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - PokeTrade</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="pokedex-wrapper">
+
+        <!-- LEFT PANEL (Main Screen) -->
+        <div class="left-panel">
+            <div class="left-top-curve">
+                <div class="camera-lens-big">
+                    <div class="reflection"></div>
+                </div>
+                <div class="status-lights">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                </div>
+            </div>
+
+            <div class="screen-container">
+                <div class="screen-border">
+                    <div class="screen-inner">
+                        <div class="screen-content">
+                            <nav class="modern-nav">
+                                <a href="login.html"
+                                    style="font-size: 12px; color: var(--ui-yellow); font-weight: bold;">
+                                    <i class="fas fa-chevron-left"></i> LOGIN
+                                </a>
+                                <div class="nav-brand">NEW TRAINER</div>
+                            </nav>
+
+                            <div
+                                style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 85%;">
+                                <div class="glass-card"
+                                    style="width: 100%; max-width: 300px; text-align: center; padding: 25px;">
+                                    <div
+                                        style="width: 50px; height: 50px; background: rgba(34, 197, 94, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; border: 1px solid var(--ui-green);">
+                                        <i class="fas fa-user-plus"
+                                            style="font-size: 20px; color: var(--ui-green);"></i>
+                                    </div>
+
+                                    <h2 class="modern-title" style="font-size: 16px; margin-bottom: 5px;">Join the
+                                        League</h2>
+                                    <div style="font-size: 10px; color: var(--text-muted); margin-bottom: 20px;">Create
+                                        your trainer profile</div>
+
+                                    <input type="text" placeholder="TRAINER NAME"
+                                        style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); padding: 10px; border-radius: 6px; color: white; margin-bottom: 10px; font-family: 'Rubik'; outline: none; font-size: 12px;">
+
+                                    <input type="email" placeholder="EMAIL ADDRESS"
+                                        style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); padding: 10px; border-radius: 6px; color: white; margin-bottom: 10px; font-family: 'Rubik'; outline: none; font-size: 12px;">
+
+                                    <input type="password" placeholder="CREATE PASSCODE"
+                                        style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); padding: 10px; border-radius: 6px; color: white; margin-bottom: 10px; font-family: 'Rubik'; outline: none; font-size: 12px;">
+
+                                    <input type="password" placeholder="CONFIRM PASSCODE"
+                                        style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); padding: 10px; border-radius: 6px; color: white; margin-bottom: 20px; font-family: 'Rubik'; outline: none; font-size: 12px;">
+
+                                    <button
+                                        style="width: 100%; background: linear-gradient(90deg, var(--ui-green), #15803d); border: none; padding: 12px; border-radius: 6px; color: white; font-weight: bold; cursor: pointer; box-shadow: 0 0 15px rgba(21, 128, 61, 0.5); transition: all 0.3s; font-size: 12px;">
+                                        REGISTER
+                                    </button>
+                                </div>
+                                <div style="margin-top: 15px; font-size: 10px;">
+                                    <a href="login.html" style="color: var(--ui-blue); text-decoration: none;">Already
+                                        have an ID? Login</a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="controls-left">
+                    <div class="black-button-round" onclick="window.location.href='index.html'"></div>
+                    <div class="system-buttons">
+                        <div class="pill-btn" style="background: #900;"></div>
+                        <div class="pill-btn" style="background: #009;"></div>
+                    </div>
+                    <div class="d-pad">
+                        <div class="up"></div>
+                        <div class="right"></div>
+                        <div class="down"></div>
+                        <div class="left"></div>
+                        <div class="center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HINGE -->
+        <div class="hinge">
+            <div class="hinge-joint"></div>
+            <div class="hinge-joint"></div>
+        </div>
+
+        <!-- RIGHT PANEL (Controls) -->
+        <div class="right-panel">
+            <div class="right-content">
+
+                <div class="info-screen">
+                    <div style="margin-bottom: 5px;">SYSTEM</div>
+                    <div style="font-size: 10px; color: #AAA;">Registration</div>
+                </div>
+
+                <div class="keypad-grid">
+                    <a href="index.html" class="key-btn">HOME</a>
+                    <a href="browse.html" class="key-btn">CARDS</a>
+                    <a href="dashboard.html" class="key-btn">DASH</a>
+                    <a href="login.html" class="key-btn">LOGIN</a>
+                    <a href="scan.html" class="key-btn">SCAN</a>
+                    <a href="trade-list.html" class="key-btn">TRADE</a>
+                    <a href="cart.html" class="key-btn">CART</a>
+                    <a href="wishlist.html" class="key-btn">WISH</a>
+                    <a href="notifications.html" class="key-btn">ALERT</a>
+                    <a href="settings.html" class="key-btn">CONFIG</a>
+                </div>
+
+                <div class="action-row">
+                    <a href="login.html" class="white-btn"
+                        style="display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: #333;">LOGIN</a>
+                    <a href="#" class="white-btn"
+                        style="display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: #333;">HELP</a>
+                </div>
+
+                <div style="display: flex; align-items: center; margin-top: 10px;">
+                    <div style="font-size: 10px; color: #440000; font-weight: bold;">POKETRADE</div>
+                    <div class="yellow-circle" onclick="location.reload()"></div>
+                </div>
+
+                <div class="black-screens">
+                    <a href="index.html" class="mini-screen">CANCEL</a>
+                    <a href="index.html" class="mini-screen">HOME</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="pokedex-controls.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist - PokeTrade</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="pokedex-wrapper">
+
+        <!-- LEFT PANEL (Main Screen) -->
+        <div class="left-panel">
+            <div class="left-top-curve">
+                <div class="camera-lens-big">
+                    <div class="reflection"></div>
+                </div>
+                <div class="status-lights">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                </div>
+            </div>
+
+            <div class="screen-container">
+                <div class="screen-border">
+                    <div class="screen-inner">
+                        <div class="screen-content">
+                            <nav class="modern-nav">
+                                <a href="dashboard.html"
+                                    style="font-size: 12px; color: var(--ui-yellow); font-weight: bold;">
+                                    <i class="fas fa-chevron-left"></i> DASH
+                                </a>
+                                <div class="nav-brand">MY WISHLIST</div>
+                            </nav>
+
+                            <!-- Wishlist Header -->
+                            <div style="text-align: center; margin-bottom: 15px;">
+                                
+                                <div style="font-size: 10px; color: var(--text-muted);">Cards you're dreaming of</div>
+                            </div>
+
+                            <!-- Wishlist Cards -->
+                            <div style="display: flex; flex-direction: column; gap: 12px;">
+
+                                <!-- Wishlist Item 1 -->
+                                <div class="glass-card" style="padding: 12px; position: relative;">
+                                    <div style="display: flex; gap: 12px; align-items: center;">
+                                        <div style="position: relative; flex-shrink: 0;">
+                                            <img src="https://images.pokemontcg.io/swsh7/215_hires.png"
+                                                style="width: 60px; height: 84px; border-radius: 6px; object-fit: cover; box-shadow: 0 4px 8px rgba(0,0,0,0.3);">
+                                            <div class="card-badge rare"
+                                                style="position: absolute; top: 4px; left: 4px; font-size: 6px; padding: 2px 4px;">
+                                                RARE</div>
+                                        </div>
+                                        <div style="flex: 1; min-width: 0;">
+                                            <div
+                                                style="font-size: 12px; font-weight: bold; color: #FFF; margin-bottom: 4px;">
+                                                Umbreon VMAX</div>
+                                            <div style="font-size: 9px; color: var(--text-muted); margin-bottom: 6px;">
+                                                Evolving Skies • #215</div>
+                                            <div
+                                                style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;">
+                                                <div
+                                                    style="font-size: 14px; font-weight: bold; color: var(--ui-green);">
+                                                    $680.00</div>
+                                                <div
+                                                    style="font-size: 8px; background: rgba(74, 222, 128, 0.2); color: var(--ui-green); padding: 2px 6px; border-radius: 4px; border: 1px solid rgba(74, 222, 128, 0.3);">
+                                                    <i class="fas fa-arrow-down"></i> 5% DROP
+                                                </div>
+                                            </div>
+                                            <div style="display: flex; gap: 6px;">
+                                                <a href="card.html"
+                                                    style="flex: 1; background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.3); color: var(--ui-blue); padding: 4px 8px; border-radius: 4px; font-size: 8px; font-weight: bold; text-align: center; text-decoration: none; transition: all 0.2s;">
+                                                    VIEW
+                                                </a>
+                                                <div onclick="this.closest('.glass-card').style.display='none';"
+                                                    style="cursor: pointer; background: rgba(244, 63, 94, 0.2); border: 1px solid rgba(244, 63, 94, 0.3); color: #f43f5e; padding: 4px 8px; border-radius: 4px; font-size: 8px; font-weight: bold; transition: all 0.2s;">
+                                                    <i class="fas fa-trash"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Wishlist Item 2 -->
+                                <div class="glass-card" style="padding: 12px; position: relative;">
+                                    <div style="display: flex; gap: 12px; align-items: center;">
+                                        <div style="position: relative; flex-shrink: 0;">
+                                            <img src="https://images.pokemontcg.io/base1/4_hires.png"
+                                                style="width: 60px; height: 84px; border-radius: 6px; object-fit: cover; box-shadow: 0 4px 8px rgba(0,0,0,0.3);">
+                                            <div class="card-badge holo"
+                                                style="position: absolute; top: 4px; left: 4px; font-size: 6px; padding: 2px 4px;">
+                                                HOLO</div>
+                                        </div>
+                                        <div style="flex: 1; min-width: 0;">
+                                            <div
+                                                style="font-size: 12px; font-weight: bold; color: #FFF; margin-bottom: 4px;">
+                                                Charizard</div>
+                                            <div style="font-size: 9px; color: var(--text-muted); margin-bottom: 6px;">
+                                                Base Set • #4/102</div>
+                                            <div
+                                                style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;">
+                                                <div
+                                                    style="font-size: 14px; font-weight: bold; color: var(--ui-green);">
+                                                    $350.00</div>
+                                                <div
+                                                    style="font-size: 8px; background: rgba(250, 204, 21, 0.2); color: var(--ui-yellow); padding: 2px 6px; border-radius: 4px; border: 1px solid rgba(250, 204, 21, 0.3);">
+                                                    IN STOCK
+                                                </div>
+                                            </div>
+                                            <div style="display: flex; gap: 6px;">
+                                                <a href="card.html"
+                                                    style="flex: 1; background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.3); color: var(--ui-blue); padding: 4px 8px; border-radius: 4px; font-size: 8px; font-weight: bold; text-align: center; text-decoration: none; transition: all 0.2s;">
+                                                    VIEW
+                                                </a>
+                                                <div onclick="this.closest('.glass-card').style.display='none';"
+                                                    style="cursor: pointer; background: rgba(244, 63, 94, 0.2); border: 1px solid rgba(244, 63, 94, 0.3); color: #f43f5e; padding: 4px 8px; border-radius: 4px; font-size: 8px; font-weight: bold; transition: all 0.2s;">
+                                                    <i class="fas fa-trash"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Wishlist Item 3 -->
+                                <div class="glass-card" style="padding: 12px; position: relative;">
+                                    <div style="display: flex; gap: 12px; align-items: center;">
+                                        <div style="position: relative; flex-shrink: 0;">
+                                            <img src="https://images.pokemontcg.io/sv3pt5/151_hires.png"
+                                                style="width: 60px; height: 84px; border-radius: 6px; object-fit: cover; box-shadow: 0 4px 8px rgba(0,0,0,0.3);">
+                                            <div class="card-badge ultra"
+                                                style="position: absolute; top: 4px; left: 4px; font-size: 6px; padding: 2px 4px;">
+                                                ULTRA</div>
+                                        </div>
+                                        <div style="flex: 1; min-width: 0;">
+                                            <div
+                                                style="font-size: 12px; font-weight: bold; color: #FFF; margin-bottom: 4px;">
+                                                Mew ex</div>
+                                            <div style="font-size: 9px; color: var(--text-muted); margin-bottom: 6px;">
+                                                151 Expansion • #151</div>
+                                            <div
+                                                style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;">
+                                                <div
+                                                    style="font-size: 14px; font-weight: bold; color: var(--ui-green);">
+                                                    $45.00</div>
+                                            </div>
+                                            <div style="display: flex; gap: 6px;">
+                                                <a href="card.html"
+                                                    style="flex: 1; background: rgba(56, 189, 248, 0.2); border: 1px solid rgba(56, 189, 248, 0.3); color: var(--ui-blue); padding: 4px 8px; border-radius: 4px; font-size: 8px; font-weight: bold; text-align: center; text-decoration: none; transition: all 0.2s;">
+                                                    VIEW
+                                                </a>
+                                                <div onclick="this.closest('.glass-card').style.display='none';"
+                                                    style="cursor: pointer; background: rgba(244, 63, 94, 0.2); border: 1px solid rgba(244, 63, 94, 0.3); color: #f43f5e; padding: 4px 8px; border-radius: 4px; font-size: 8px; font-weight: bold; transition: all 0.2s;">
+                                                    <i class="fas fa-trash"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="controls-left">
+                    <div class="black-button-round" onclick="window.location.href='index.html'"></div>
+                    <div class="system-buttons">
+                        <div class="pill-btn" style="background: #900;"></div>
+                        <div class="pill-btn" style="background: #009;"></div>
+                    </div>
+                    <div class="d-pad">
+                        <div class="up"></div>
+                        <div class="right"></div>
+                        <div class="down"></div>
+                        <div class="left"></div>
+                        <div class="center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HINGE -->
+        <div class="hinge">
+            <div class="hinge-joint"></div>
+            <div class="hinge-joint"></div>
+        </div>
+
+        <!-- RIGHT PANEL (Controls) -->
+        <div class="right-panel">
+            <div class="right-content">
+
+                <div class="info-screen">
+                    <div style="margin-bottom: 5px;">WISHLIST</div>
+                    <div style="font-size: 10px; color: var(--ui-yellow);">3 Items Saved</div>
+                </div>
+
+                <div class="keypad-grid">
+                    <a href="index.html" class="key-btn">HOME</a>
+                    <a href="browse.html" class="key-btn">CARDS</a>
+                    <a href="dashboard.html" class="key-btn">DASH</a>
+                    <a href="login.html" class="key-btn">LOGIN</a>
+                    <a href="scan.html" class="key-btn">SCAN</a>
+                    <a href="trade-list.html" class="key-btn">TRADE</a>
+                    <a href="cart.html" class="key-btn">CART</a>
+                    <a href="wishlist.html" class="key-btn">WISH</a>
+                    <a href="notifications.html" class="key-btn">ALERT</a>
+                    <a href="settings.html" class="key-btn">CONFIG</a>
+                </div>
+
+                <div class="action-row">
+                    <a href="browse.html" class="white-btn"
+                        style="display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: #333;">ADD
+                        MORE</a>
+                </div>
+
+                <div style="display: flex; align-items: center; margin-top: 10px;">
+                    <div style="font-size: 10px; color: #440000; font-weight: bold;">POKETRADE</div>
+                    <div class="yellow-circle" onclick="location.reload()"></div>
+                </div>
+
+                <div class="black-screens">
+                    <a href="dashboard.html" class="mini-screen">BACK</a>
+                    <a href="index.html" class="mini-screen">HOME</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="pokedex-controls.js"></script>
+</body>
+
+</html>

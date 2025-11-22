@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trade Offers - PokeTrade</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="pokedex-wrapper">
+
+        <!-- LEFT PANEL (Main Screen) -->
+        <div class="left-panel">
+            <div class="left-top-curve">
+                <div class="camera-lens-big">
+                    <div class="reflection"></div>
+                </div>
+                <div class="status-lights">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                </div>
+            </div>
+
+            <div class="screen-container">
+                <div class="screen-border">
+                    <div class="screen-inner">
+                        <div class="screen-content">
+                            <nav class="modern-nav">
+                                <a href="dashboard.html"
+                                    style="font-size: 12px; color: var(--ui-yellow); font-weight: bold;">
+                                    <i class="fas fa-chevron-left"></i> BACK</a>
+                                <div class="nav-brand">ACTIVE TRADES</div>
+                            </nav>
+
+                            <div style="text-align: center; margin-bottom: 15px;">
+                                <div style="font-size: 10px; color: var(--text-muted);">Select a trade to view details
+                                </div>
+                            </div>
+
+                            <!-- Trade Offers List -->
+                            <div style="display: flex; flex-direction: column; gap: 10px;">
+
+                                <!-- Trade Offer 1 -->
+                                <a href="trade-room.html" class="glass-card"
+                                    style="padding: 12px; text-decoration: none; transition: all 0.2s; cursor: pointer;">
+                                    <div
+                                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                                        <div style="display: flex; align-items: center; gap: 8px;">
+                                            <div
+                                                style="width: 30px; height: 30px; border-radius: 50%; background: var(--ui-yellow); display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 11px; color: #000;">
+                                                GO</div>
+                                            <div>
+                                                <div style="font-size: 11px; font-weight: bold; color: #FFF;">Gary Oak
+                                                </div>
+                                                <div style="font-size: 8px; color: var(--text-muted);">Active • 2 min
+                                                    ago</div>
+                                            </div>
+                                        </div>
+                                        <div class="status-dot pulse"></div>
+                                    </div>
+                                    <div style="display: flex; gap: 10px; align-items: center;">
+                                        <div style="flex: 1; text-align: center;">
+                                            <div style="font-size: 8px; color: var(--ui-blue); margin-bottom: 4px;">YOU
+                                                GET</div>
+                                            <img src="https://images.pokemontcg.io/swsh12/184_hires.png"
+                                                style="width: 40px; margin-bottom: 2px;">
+                                            <div style="font-size: 9px; color: #FFF;">Lugia V</div>
+                                            <div style="font-size: 8px; color: var(--ui-green);">$120</div>
+                                        </div>
+                                        <div style="color: var(--ui-yellow); font-size: 14px;">
+                                            <i class="fas fa-exchange-alt"></i>
+                                        </div>
+                                        <div style="flex: 1; text-align: center;">
+                                            <div style="font-size: 8px; color: var(--ui-yellow); margin-bottom: 4px;">
+                                                YOU GIVE</div>
+                                            <img src="https://images.pokemontcg.io/base1/4_hires.png"
+                                                style="width: 40px; margin-bottom: 2px;">
+                                            <div style="font-size: 9px; color: #FFF;">Charizard</div>
+                                            <div style="font-size: 8px; color: var(--ui-green);">$350</div>
+                                        </div>
+                                    </div>
+                                </a>
+
+                                <!-- Trade Offer 2 -->
+                                <a href="trade-room.html" class="glass-card"
+                                    style="padding: 12px; text-decoration: none; transition: all 0.2s; cursor: pointer; opacity: 0.8;">
+                                    <div
+                                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                                        <div style="display: flex; align-items: center; gap: 8px;">
+                                            <div
+                                                style="width: 30px; height: 30px; border-radius: 50%; background: var(--ui-blue); display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 11px; color: #FFF;">
+                                                MB</div>
+                                            <div>
+                                                <div style="font-size: 11px; font-weight: bold; color: #FFF;">Misty Blue
+                                                </div>
+                                                <div style="font-size: 8px; color: var(--text-muted);">Pending • 1 hour
+                                                    ago</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div style="display: flex; gap: 10px; align-items: center;">
+                                        <div style="flex: 1; text-align: center;">
+                                            <div style="font-size: 8px; color: var(--ui-blue); margin-bottom: 4px;">YOU
+                                                GET</div>
+                                            <img src="https://images.pokemontcg.io/sv3pt5/151_hires.png"
+                                                style="width: 40px; margin-bottom: 2px;">
+                                            <div style="font-size: 9px; color: #FFF;">Mew ex</div>
+                                            <div style="font-size: 8px; color: var(--ui-green);">$45</div>
+                                        </div>
+                                        <div style="color: var(--ui-yellow); font-size: 14px;">
+                                            <i class="fas fa-exchange-alt"></i>
+                                        </div>
+                                        <div style="flex: 1; text-align: center;">
+                                            <div style="font-size: 8px; color: var(--ui-yellow); margin-bottom: 4px;">
+                                                YOU GIVE</div>
+                                            <img src="https://images.pokemontcg.io/swsh7/215_hires.png"
+                                                style="width: 40px; margin-bottom: 2px;">
+                                            <div style="font-size: 9px; color: #FFF;">Umbreon</div>
+                                            <div style="font-size: 8px; color: var(--ui-green);">$680</div>
+                                        </div>
+                                    </div>
+                                </a>
+
+                                <!-- Trade Offer 3 -->
+                                <a href="trade-room.html" class="glass-card"
+                                    style="padding: 12px; text-decoration: none; transition: all 0.2s; cursor: pointer; opacity: 0.8;">
+                                    <div
+                                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                                        <div style="display: flex; align-items: center; gap: 8px;">
+                                            <div
+                                                style="width: 30px; height: 30px; border-radius: 50%; background: var(--ui-green); display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 11px; color: #000;">
+                                                BK</div>
+                                            <div>
+                                                <div style="font-size: 11px; font-weight: bold; color: #FFF;">Brock
+                                                    Kanto</div>
+                                                <div style="font-size: 8px; color: var(--text-muted);">Waiting • 3 hours
+                                                    ago</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div style="display: flex; gap: 10px; align-items: center;">
+                                        <div style="flex: 1; text-align: center;">
+                                            <div style="font-size: 8px; color: var(--ui-blue); margin-bottom: 4px;">YOU
+                                                GET</div>
+                                            <img src="https://images.pokemontcg.io/sv4/223_hires.png"
+                                                style="width: 40px; margin-bottom: 2px;">
+                                            <div style="font-size: 9px; color: #FFF;">Roaring Moon</div>
+                                            <div style="font-size: 8px; color: var(--ui-green);">$85</div>
+                                        </div>
+                                        <div style="color: var(--ui-yellow); font-size: 14px;">
+                                            <i class="fas fa-exchange-alt"></i>
+                                        </div>
+                                        <div style="flex: 1; text-align: center;">
+                                            <div style="font-size: 8px; color: var(--ui-yellow); margin-bottom: 4px;">
+                                                YOU GIVE</div>
+                                            <img src="https://images.pokemontcg.io/swsh12/184_hires.png"
+                                                style="width: 40px; margin-bottom: 2px;">
+                                            <div style="font-size: 9px; color: #FFF;">Lugia V</div>
+                                            <div style="font-size: 8px; color: var(--ui-green);">$120</div>
+                                        </div>
+                                    </div>
+                                </a>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="controls-left">
+                    <div class="black-button-round" onclick="window.location.href='index.html'"></div>
+                    <div class="system-buttons">
+                        <div class="pill-btn" style="background: #900;"></div>
+                        <div class="pill-btn" style="background: #009;"></div>
+                    </div>
+                    <div class="d-pad">
+                        <div class="up"></div>
+                        <div class="right"></div>
+                        <div class="down"></div>
+                        <div class="left"></div>
+                        <div class="center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HINGE -->
+        <div class="hinge">
+            <div class="hinge-joint"></div>
+            <div class="hinge-joint"></div>
+        </div>
+
+        <!-- RIGHT PANEL (Controls) -->
+        <div class="right-panel">
+            <div class="right-content">
+
+                <div class="info-screen">
+                    <div style="margin-bottom: 5px;">TRADE CENTER</div>
+                    <div style="font-size: 10px; color: #AAA;">3 Active Offers</div>
+                </div>
+
+                <div class="keypad-grid">
+                    <a href="index.html" class="key-btn">HOME</a>
+                    <a href="browse.html" class="key-btn">CARDS</a>
+                    <a href="dashboard.html" class="key-btn">DASH</a>
+                    <a href="login.html" class="key-btn">LOGIN</a>
+                    <a href="scan.html" class="key-btn">SCAN</a>
+                    <a href="trade-list.html" class="key-btn">TRADE</a>
+                    <a href="cart.html" class="key-btn">CART</a>
+                    <a href="wishlist.html" class="key-btn">WISH</a>
+                    <a href="notifications.html" class="key-btn">ALERT</a>
+                    <a href="settings.html" class="key-btn">CONFIG</a>
+                </div>
+
+                <div class="action-row">
+                    <a href="trade.html" class="white-btn"
+                        style="display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: white; background: linear-gradient(180deg, #4ade80 0%, #22c55e 100%); border-color: #16a34a;">
+                        NEW TRADE</a>
+                </div>
+
+                <div style="display: flex; align-items: center; margin-top: 10px;">
+                    <div style="font-size: 10px; color: #440000; font-weight: bold;">POKETRADE</div>
+                    <div class="yellow-circle" onclick="location.reload()"></div>
+                </div>
+
+                <div class="black-screens">
+                    <a href="dashboard.html" class="mini-screen">PROFILE</a>
+                    <a href="browse.html" class="mini-screen">MARKET</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="pokedex-controls.js"></script>
+</body>
+
+</html>

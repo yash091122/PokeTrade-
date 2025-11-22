@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse - PokeTrade</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="pokedex-wrapper">
+
+        <!-- LEFT PANEL (Main Screen) -->
+        <div class="left-panel">
+            <div class="left-top-curve">
+                <div class="camera-lens-big">
+                    <div class="reflection"></div>
+                </div>
+                <div class="status-lights">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                </div>
+            </div>
+
+            <div class="screen-container">
+                <div class="screen-border">
+                    <div class="screen-inner">
+                        <div class="screen-content">
+                            <nav class="modern-nav">
+                                <a href="index.html"
+                                    style="font-size: 12px; color: var(--ui-yellow); font-weight: bold;">
+                                    <i class="fas fa-chevron-left"></i> HOME
+                                </a>
+                                <div class="nav-brand">DATABASE</div>
+                            </nav>
+
+                            <!-- Search Bar -->
+                            <div class="search-filter-bar">
+                                <div class="search-wrapper">
+                                    <i class="fas fa-search search-icon"></i>
+                                    <input type="text" id="searchInput" placeholder="Search Pokémon..."
+                                        class="search-input">
+                                </div>
+                            </div>
+
+                            <!-- Active Filters Display -->
+                            <div id="activeFilters"
+                                style="display: none; gap: 10px; margin-bottom: 10px; font-size: 10px; color: var(--ui-blue);">
+                                <span id="filterStatus"></span>
+                                <span id="sortStatus"></span>
+                            </div>
+
+                            <div class="product-grid" id="productGrid">
+                                <!-- Card 1 -->
+                                <a href="card.html" class="product-card" data-name="umbreon vmax" data-price="680"
+                                    data-rarity="secret rare">
+                                    <div class="card-badge rare">SECRET RARE</div>
+                                    <div class="wishlist-btn"
+                                        onclick="event.preventDefault(); this.classList.toggle('active');"
+                                        title="Add to Wishlist">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                    <div class="product-img">
+                                        <img src="https://images.pokemontcg.io/swsh7/215_hires.png" alt="Umbreon">
+                                    </div>
+                                    <div class="product-info">
+                                        <div class="product-title">Umbreon VMAX</div>
+                                        <div class="product-meta">Evolving Skies</div>
+                                        <div class="product-bottom">
+                                            <div class="product-price">$680.00</div>
+                                            <div class="card-arrow"><i class="fas fa-arrow-right"></i></div>
+                                        </div>
+                                    </div>
+                                </a>
+
+                                <!-- Card 2 -->
+                                <a href="card.html" class="product-card" data-name="charizard" data-price="350"
+                                    data-rarity="holo rare">
+                                    <div class="card-badge holo">HOLO RARE</div>
+                                    <div class="wishlist-btn"
+                                        onclick="event.preventDefault(); this.classList.toggle('active');"
+                                        title="Add to Wishlist">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                    <div class="product-img">
+                                        <img src="https://images.pokemontcg.io/base1/4_hires.png" alt="Charizard">
+                                    </div>
+                                    <div class="product-info">
+                                        <div class="product-title">Charizard</div>
+                                        <div class="product-meta">Base Set</div>
+                                        <div class="product-bottom">
+                                            <div class="product-price">$350.00</div>
+                                            <div class="card-arrow"><i class="fas fa-arrow-right"></i></div>
+                                        </div>
+                                    </div>
+                                </a>
+
+                                <!-- Card 3 -->
+                                <a href="card.html" class="product-card" data-name="mew ex" data-price="45"
+                                    data-rarity="ultra rare">
+                                    <div class="card-badge ultra">ULTRA RARE</div>
+                                    <div class="wishlist-btn"
+                                        onclick="event.preventDefault(); this.classList.toggle('active');"
+                                        title="Add to Wishlist">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                    <div class="product-img">
+                                        <img src="https://images.pokemontcg.io/sv3pt5/151_hires.png" alt="Mew">
+                                    </div>
+                                    <div class="product-info">
+                                        <div class="product-title">Mew ex</div>
+                                        <div class="product-meta">151 Expansion</div>
+                                        <div class="product-bottom">
+                                            <div class="product-price">$45.00</div>
+                                            <div class="card-arrow"><i class="fas fa-arrow-right"></i></div>
+                                        </div>
+                                    </div>
+                                </a>
+
+                                <!-- Card 4 -->
+                                <a href="card.html" class="product-card" data-name="lugia v" data-price="120"
+                                    data-rarity="v rare">
+                                    <div class="card-badge v-rare">V RARE</div>
+                                    <div class="wishlist-btn"
+                                        onclick="event.preventDefault(); this.classList.toggle('active');"
+                                        title="Add to Wishlist">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                    <div class="product-img">
+                                        <img src="https://images.pokemontcg.io/swsh12/184_hires.png" alt="Lugia">
+                                    </div>
+                                    <div class="product-info">
+                                        <div class="product-title">Lugia V</div>
+                                        <div class="product-meta">Silver Tempest</div>
+                                        <div class="product-bottom">
+                                            <div class="product-price">$120.00</div>
+                                            <div class="card-arrow"><i class="fas fa-arrow-right"></i></div>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="controls-left">
+                    <div class="black-button-round" onclick="window.location.href='index.html'"></div>
+                    <div class="system-buttons">
+                        <div class="pill-btn" style="background: #900;"></div>
+                        <div class="pill-btn" style="background: #009;"></div>
+                    </div>
+                    <div class="d-pad">
+                        <div class="up"></div>
+                        <div class="right"></div>
+                        <div class="down"></div>
+                        <div class="left"></div>
+                        <div class="center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HINGE -->
+        <div class="hinge">
+            <div class="hinge-joint"></div>
+            <div class="hinge-joint"></div>
+        </div>
+
+        <!-- RIGHT PANEL (Controls) -->
+        <div class="right-panel">
+            <div class="right-content">
+
+                <div class="info-screen">
+                    <div style="margin-bottom: 5px;">BROWSING...</div>
+                    <div style="font-size: 10px; color: #AAA;">4 Cards Found</div>
+                </div>
+
+                <div class="keypad-grid">
+                    <a href="index.html" class="key-btn">HOME</a>
+                    <a href="browse.html" class="key-btn">CARDS</a>
+                    <a href="dashboard.html" class="key-btn">DASH</a>
+                    <a href="login.html" class="key-btn">LOGIN</a>
+                    <a href="scan.html" class="key-btn">SCAN</a>
+                    <a href="trade-list.html" class="key-btn">TRADE</a>
+                    <a href="cart.html" class="key-btn">CART</a>
+                    <a href="wishlist.html" class="key-btn">WISH</a>
+                    <a href="notifications.html" class="key-btn">ALERT</a>
+                    <a href="settings.html" class="key-btn">CONFIG</a>
+                </div>
+
+                <div class="action-row">
+                    <div id="rightFilterBtn" class="white-btn"
+                        style="cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: #333;">
+                        FILTER</div>
+                    <div id="rightSortBtn" class="white-btn"
+                        style="cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: #333;">
+                        SORT</div>
+                </div>
+
+                <div style="display: flex; align-items: center; margin-top: 10px;">
+                    <div style="font-size: 10px; color: #440000; font-weight: bold;">POKETRADE</div>
+                    <div class="yellow-circle" onclick="location.reload()"></div>
+                </div>
+
+                <div class="black-screens">
+                    <a href="browse.html" class="mini-screen">NEXT</a>
+                    <a href="browse.html" class="mini-screen">PREV</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+    <script src="pokedex-controls.js"></script>
+</body>
+
+</html>

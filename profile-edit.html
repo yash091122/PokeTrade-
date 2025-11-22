@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Profile - PokeTrade</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="pokedex-wrapper">
+
+        <!-- LEFT PANEL (Main Screen) -->
+        <div class="left-panel">
+            <div class="left-top-curve">
+                <div class="camera-lens-big">
+                    <div class="reflection"></div>
+                </div>
+                <div class="status-lights">
+                    <div class="light red"></div>
+                    <div class="light yellow"></div>
+                    <div class="light green"></div>
+                </div>
+            </div>
+
+            <div class="screen-container">
+                <div class="screen-border">
+                    <div class="screen-inner">
+                        <div class="screen-content">
+                            <nav class="modern-nav">
+                                <a href="dashboard.html"
+                                    style="font-size: 12px; color: var(--ui-yellow); font-weight: bold;">
+                                    <i class="fas fa-chevron-left"></i> DASH
+                                </a>
+                                <div class="nav-brand">EDIT PROFILE</div>
+                            </nav>
+
+                            <div style="overflow-y: auto; height: 90%; padding-right: 5px;">
+
+                                <!-- Avatar Section -->
+                                <div class="glass-card" style="margin-bottom: 20px; text-align: center; padding: 20px;">
+                                    <div style="position: relative; display: inline-block;">
+                                        <div
+                                            style="width: 80px; height: 80px; background: linear-gradient(135deg, var(--ui-blue), #1e40af); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 24px; border: 3px solid white; margin-bottom: 10px;">
+                                            AK
+                                        </div>
+                                        <div
+                                            style="position: absolute; bottom: 10px; right: 0; background: var(--ui-yellow); width: 25px; height: 25px; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 2px solid #333; cursor: pointer;">
+                                            <i class="fas fa-camera" style="font-size: 10px; color: #333;"></i>
+                                        </div>
+                                    </div>
+                                    <div
+                                        style="font-size: 10px; color: var(--ui-blue); font-weight: bold; cursor: pointer;">
+                                        CHANGE AVATAR</div>
+                                </div>
+
+                                <!-- Form Section -->
+                                <div class="glass-card" style="padding: 20px;">
+                                    <div style="margin-bottom: 15px;">
+                                        <label
+                                            style="display: block; font-size: 10px; color: var(--text-muted); margin-bottom: 5px;">DISPLAY
+                                            NAME</label>
+                                        <input type="text" value="Ash Ketchum"
+                                            style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); padding: 10px; border-radius: 6px; color: white; font-family: 'Rubik'; outline: none;">
+                                    </div>
+
+                                    <div style="margin-bottom: 15px;">
+                                        <label
+                                            style="display: block; font-size: 10px; color: var(--text-muted); margin-bottom: 5px;">EMAIL
+                                            ADDRESS</label>
+                                        <input type="email" value="ash@pallet.town" readonly
+                                            style="width: 100%; background: rgba(0,0,0,0.5); border: 1px solid var(--glass-border); padding: 10px; border-radius: 6px; color: #AAA; font-family: 'Rubik'; outline: none; cursor: not-allowed;">
+                                    </div>
+
+                                    <div style="margin-bottom: 15px;">
+                                        <label
+                                            style="display: block; font-size: 10px; color: var(--text-muted); margin-bottom: 5px;">PHONE
+                                            NUMBER</label>
+                                        <input type="tel" value="+81 90-1234-5678"
+                                            style="width: 100%; background: rgba(0,0,0,0.3); border: 1px solid var(--glass-border); padding: 10px; border-radius: 6px; color: white; font-family: 'Rubik'; outline: none;">
+                                    </div>
+
+                                    <div style="margin-bottom: 5px;">
+                                        <label
+                                            style="display: block; font-size: 10px; color: var(--text-muted); margin-bottom: 5px;">FAVORITE
+                                            TYPE</label>
+                                        <div style="display: flex; gap: 10px;">
+                                            <div
+                                                style="background: rgba(255,0,0,0.2); border: 1px solid red; padding: 5px 10px; border-radius: 4px; font-size: 10px; color: red; cursor: pointer;">
+                                                FIRE</div>
+                                            <div
+                                                style="background: rgba(255,255,255,0.1); border: 1px solid #555; padding: 5px 10px; border-radius: 4px; font-size: 10px; color: #AAA; cursor: pointer;">
+                                                WATER</div>
+                                            <div
+                                                style="background: rgba(255,255,255,0.1); border: 1px solid #555; padding: 5px 10px; border-radius: 4px; font-size: 10px; color: #AAA; cursor: pointer;">
+                                                GRASS</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Verification Link -->
+                                <div class="glass-card"
+                                    style="margin-top: 20px; padding: 15px; display: flex; justify-content: space-between; align-items: center; border-color: var(--ui-yellow); background: rgba(234, 179, 8, 0.05); cursor: pointer;"
+                                    onclick="window.location.href='kyc.html'">
+                                    <div>
+                                        <div style="font-size: 11px; font-weight: bold; color: var(--ui-yellow);">
+                                            IDENTITY VERIFICATION</div>
+                                        <div style="font-size: 9px; color: #AAA;">Unlock selling features</div>
+                                    </div>
+                                    <i class="fas fa-chevron-right" style="color: var(--ui-yellow);"></i>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="controls-left">
+                    <div class="black-button-round" onclick="window.location.href='index.html'"></div>
+                    <div class="system-buttons">
+                        <div class="pill-btn" style="background: #900;"></div>
+                        <div class="pill-btn" style="background: #009;"></div>
+                    </div>
+                    <div class="d-pad">
+                        <div class="up"></div>
+                        <div class="right"></div>
+                        <div class="down"></div>
+                        <div class="left"></div>
+                        <div class="center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HINGE -->
+        <div class="hinge">
+            <div class="hinge-joint"></div>
+            <div class="hinge-joint"></div>
+        </div>
+
+        <!-- RIGHT PANEL (Controls) -->
+        <div class="right-panel">
+            <div class="right-content">
+
+                <div class="info-screen">
+                    <div style="margin-bottom: 5px;">SETTINGS</div>
+                    <div style="font-size: 10px; color: #AAA;">Edit Profile</div>
+                </div>
+
+                <div class="keypad-grid">
+                    <a href="index.html" class="key-btn">HOME</a>
+                    <a href="browse.html" class="key-btn">CARDS</a>
+                    <a href="dashboard.html" class="key-btn">DASH</a>
+                    <a href="login.html" class="key-btn">LOGIN</a>
+                    <a href="scan.html" class="key-btn">SCAN</a>
+                    <a href="trade-list.html" class="key-btn">TRADE</a>
+                    <a href="cart.html" class="key-btn">CART</a>
+                    <a href="wishlist.html" class="key-btn">WISH</a>
+                    <a href="notifications.html" class="key-btn">ALERT</a>
+                    <a href="settings.html" class="key-btn">CONFIG</a>
+                </div>
+
+                <div class="action-row">
+                    <a href="dashboard.html" class="white-btn"
+                        style="display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: #333; background: linear-gradient(180deg, #4ade80 0%, #22c55e 100%); border-color: #16a34a;">SAVE</a>
+                    <a href="dashboard.html" class="white-btn"
+                        style="display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: bold; color: #333;">CANCEL</a>
+                </div>
+
+                <div style="display: flex; align-items: center; margin-top: 10px;">
+                    <div style="font-size: 10px; color: #440000; font-weight: bold;">POKETRADE</div>
+                    <div class="yellow-circle" onclick="location.reload()"></div>
+                </div>
+
+                <div class="black-screens">
+                    <a href="dashboard.html" class="mini-screen">BACK</a>
+                    <a href="index.html" class="mini-screen">HOME</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="pokedex-controls.js"></script>
+</body>
+
+</html>
